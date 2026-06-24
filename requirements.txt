@@ -1,0 +1,4 @@
+arcadepy
+openai
+slack-bolt
+python-dotenv
